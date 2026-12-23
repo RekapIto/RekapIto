@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "Rekapito.app",
+        "sha256_cert_fingerprints": ["D7:8E:15:2E:8F:E4:89:E5:E7:C6:A6:CC:B0:FB:42:42:20:BE:2C:77:79:11:97:98:C9:27:CC:C1:86:08:C5:E4"]
+      }
+    }]
