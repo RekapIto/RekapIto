@@ -1,6 +1,9 @@
 <!DOCTYPE html>
 <html lang="id"><head><meta charset="utf-8"><title>RekapIto</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#F9F5F0">
+<link rel="icon" type="image/svg+xml" href="/icon.svg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap">
 <style>
 :root{--bg:#F9F5F0;--sf:#FFFDFA;--ink:#45382F;--mut:#85766a;--acc:#B6A18E;--ln:#e7ded3;--ok:#5b7f5b;--wn:#b7791f;--bd:#b4493d;--pri:#45382F;--on:#F9F5F0;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -847,4 +850,5 @@ let ses=null;try{ses=JSON.parse(sessionStorage.getItem('rk_sess')||'null')}catch
 readAuthHash();
 sbInit();
 if(pendTok)SB.auth.setSession(pendTok).then(({error})=>{if(error){toast('Masuk dengan Google gagal. Coba lagi.','err');authScreen()}});
-</script></body></html>
+</script>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script></body></html>
